@@ -26,7 +26,7 @@ jobs:
           EMAIL: ${{ inputs.email }}
         run: |
           npm i puppeteer-core@23 --silent --no-audit --no-fund
-          node r49cf2_run.js
+          node r49cf3_run.js
       - if: always()
         shell: pwsh
         run: |
