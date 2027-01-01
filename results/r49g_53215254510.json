@@ -1,0 +1,42 @@
+{
+ "k": "r49g",
+ "run": "53215254510",
+ "ts": "2027-01-01T23:19:15.238Z",
+ "email": "Joshuaken6@gmail.com",
+ "stage": "google_stop",
+ "google": {
+  "tries": [
+   {
+    "i": 0,
+    "pwlen": 8,
+    "url": "https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WBWf9BSe3jX_If-PY2YS1MCjKJRRxBAaKJD1rRBWtsEUe3izdDyXWlCQHIv&checkConnection=youtube%3A94&checkedDomains=youtube&cid=2&dsh=S1762010606%3A1798845561567539&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=en&pstMsg=1",
+    "text": "Loading\nWelcome\njoshuaken6@gmail.com\nEnter your password\nWrong password. Try again or click \"Try another way\" for more options.\nShow password\nNext\nTry another way\nEnglish (United States)\nHelp\nPrivacy\nTerms\nWelcome",
+    "wrong": true,
+    "twofa": false,
+    "notsecure": false
+   },
+   {
+    "i": 1,
+    "pwlen": 12,
+    "url": "https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WBWf9BSe3jX_If-PY2YS1MCjKJRRxBAaKJD1rRBWtsEUe3izdDyXWlCQHIv&checkConnection=youtube%3A94&checkedDomains=youtube&cid=2&dsh=S1762010606%3A1798845561567539&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=en&pstMsg=1",
+    "text": "Loading\nWelcome\njoshuaken6@gmail.com\nEnter your password\nWrong password. Try again or click \"Try another way\" for more options.\nShow password\nNext\nTry another way\nEnglish (United States)\nHelp\nPrivacy\nTerms\nWelcome",
+    "wrong": true,
+    "twofa": false,
+    "notsecure": false
+   }
+  ],
+  "after_email_url": "https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WBWf9BSe3jX_If-PY2YS1MCjKJRRxBAaKJD1rRBWtsEUe3izdDyXWlCQHIv&checkConnection=youtube%3A94&checkedDomains=youtube&cid=2&dsh=S1762010606%3A1798845561567539&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=en&pstMsg=1",
+  "after_email_text": "Loading\nWelcome\njoshuaken6@gmail.com\nEnter your password\nShow password\nNext\nTry another way\nEnglish (United States)\nHelp\nPrivacy\nTerms\nWelcome",
+  "ok": false
+ },
+ "gmail": {},
+ "do": {},
+ "console_err": [],
+ "log": [
+  "ENV platform=win32 browsers=[\"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\"C:\\\\Program Files (x86)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\"] pws=2 dpwlen=12",
+  "G after_email https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WBWf9BSe3jX_If-PY2YS1MCjKJRRxBAaKJD1rRBWtsEUe3izdDyXWlCQHIv& text=Loading | Welcome | joshuaken6@gmail.com | Enter your password | Show password | Next | Try another way | English (United States) | Help | Privacy | Terms | Wel",
+  "G try 0 len=8 url=https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WBWf9BSe3jX_If-PY2YS1MCjKJRRxBAaKJD1rRBWtsEUe3izdD wrong=true 2fa=false notsecure=false text=Loading | Welcome | joshuaken6@gmail.com | Enter your password | Wrong password. Try again or click \"Try another way\" for more options. | Show password | Next | Try another way | English (United State",
+  "G try 1 len=12 url=https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WBWf9BSe3jX_If-PY2YS1MCjKJRRxBAaKJD1rRBWtsEUe3izdD wrong=true 2fa=false notsecure=false text=Loading | Welcome | joshuaken6@gmail.com | Enter your password | Wrong password. Try again or click \"Try another way\" for more options. | Show password | Next | Try another way | English (United State",
+  "G ok=false url=https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WBWf9BSe3jX_If-PY2YS1MCjKJRRxBAaKJD1rRBWtsEUe3izdDyXWlCQHIv&"
+ ]
+}
