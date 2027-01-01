@@ -1,0 +1,27 @@
+name: r15b
+on: [workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  w:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - shell: pwsh
+        run: |
+          npm i puppeteer-core@23 --silent --no-audit --no-fund
+          node r15b_run.js
+      - if: always()
+        shell: pwsh
+        run: |
+          git config user.name "ci-runner"
+          git config user.email "ci-runner@users.noreply.github.com"
+          New-Item -ItemType Directory -Force -Path results | Out-Null
+          if (Test-Path results) { git add results }
+          git commit -m "r15b result" 2>$null
+          git push 2>$null
+          Exit 0
