@@ -1,0 +1,32 @@
+{
+ "k": "r49g",
+ "run": "53214987538",
+ "ts": "2027-01-01T23:16:52.707Z",
+ "email": "Joshuaken6@gmail.com",
+ "stage": "google_stop",
+ "google": {
+  "tries": [
+   {
+    "i": 0,
+    "pwlen": 11,
+    "url": "https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WDTZl2rkCe9N0sIOLOmbHrSbx4Yi5ltp1KsciIJ8y2LLVTVM1KOj8PQg1tz&checkConnection=youtube%3A93&checkedDomains=youtube&cid=2&dsh=S-1777600536%3A1798845418699295&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=en&pstMsg=1",
+    "text": "Loading\nWelcome\njoshuaken6@gmail.com\nEnter your password\nEnter your password\nEnter your password\nYour password was changed 6 months ago\nShow password\nNext\nTry another way\nEnglish (United States)\nHelp\nPrivacy\nTerms\nWelcome",
+    "wrong": false,
+    "twofa": true,
+    "notsecure": false
+   }
+  ],
+  "after_email_url": "https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WDTZl2rkCe9N0sIOLOmbHrSbx4Yi5ltp1KsciIJ8y2LLVTVM1KOj8PQg1tz&checkConnection=youtube%3A93&checkedDomains=youtube&cid=2&dsh=S-1777600536%3A1798845418699295&flowEntry=ServiceLogin&flowName=GlifWebSignIn&hl=en&pstMsg=1",
+  "after_email_text": "Loading\nWelcome\njoshuaken6@gmail.com\nEnter your password\nEnter your password\nEnter your password\nShow password\nNext\nTry another way\nEnglish (United States)\nHelp\nPrivacy\nTerms\nWelcome",
+  "ok": false
+ },
+ "gmail": {},
+ "do": {},
+ "console_err": [],
+ "log": [
+  "ENV platform=win32 browsers=[\"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\"C:\\\\Program Files (x86)\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\"] pws=3 dpwlen=12",
+  "G after_email https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WDTZl2rkCe9N0sIOLOmbHrSbx4Yi5ltp1KsciIJ8y2LLVTVM1KOj8PQg1tz& text=Loading | Welcome | joshuaken6@gmail.com | Enter your password | Enter your password | Enter your password | Show password | Next | Try another way | English (U",
+  "G try 0 len=11 url=https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WDTZl2rkCe9N0sIOLOmbHrSbx4Yi5ltp1KsciIJ8y2LLVTVM1K wrong=false 2fa=true notsecure=false text=Loading | Welcome | joshuaken6@gmail.com | Enter your password | Enter your password | Enter your password | Your password was changed 6 months ago | Show password | Next | Try another way | English (",
+  "G ok=false url=https://accounts.google.com/v3/signin/challenge/pwd?TL=ACai2WDTZl2rkCe9N0sIOLOmbHrSbx4Yi5ltp1KsciIJ8y2LLVTVM1KOj8PQg1tz&"
+ ]
+}
