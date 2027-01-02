@@ -1,0 +1,50 @@
+{
+ "k": "r67v7",
+ "run": "53253576636",
+ "ts": "2027-01-02T05:21:55.943Z",
+ "stage": "done",
+ "zoomeye": [
+  {
+   "q": "cert=\"tazipay.com\"",
+   "status": 200,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 156, \"labels\": [\"cert=\\\"tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"3061fcf177259469711be2fd21b97b1b\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "cert=\"secureapi.tazipay.com\"",
+   "status": 200,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 90, \"labels\": [\"cert=\\\"secureapi.tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"b7cf4a28d052bc06e4f8d00438894b53\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "cert.subject:\"tazipay.com\"",
+   "status": 200,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 106, \"labels\": [\"cert.subject:\\\"tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"695eaba73ae18b08486fbd42f0f6b318\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "ssl.cert.subject.cn:\"tazipay.com\"",
+   "status": 200,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 84, \"labels\": [\"ssl.cert.subject.cn:\\\"tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"e32d6e8ba14642f502f1fac44de098ad\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "cert:\"Let's Encrypt\"",
+   "status": 200,
+   "total": 14,
+   "n": 10,
+   "body": "{\"status\": 200, \"matches\": [{\"body_hash\": {\"mmh3\": \"26299346\", \"md5\": \"eb4cfafc1cc8e2b019762fa1acf0669b\"}, \"jarm\": \"\", \"header_moved\": \"HTTP/1.1  200 OK\\nContent-Type: text/html; charset=utf-8\\nCf-Cache-Status: DYNAMIC\\nAlt-Svc: h3=\\\":443\\\"; ma=86400\\nStrict-Transport-Security: max-age=31536000\\nServer-Timing: cfCacheStatus;desc=\\\"DYNAMIC\\\"\\ncfEdge;dur=35,cfOrigin;dur=525\\nNel: {\\\"report_to\\\":\\\"cf-nel\\\",\\\"success_fraction\\\":0.0,\\\"max_age\\\":604800}\\nServer: cloudflare\\nDate: Fri, 01 Jan 2027 01:15:02 GMT\\nContent-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'\\nX-Frame-Options: DENY\\nVary: accept-encoding\\nCf-Ray: a72daba6df7c9a66-LAX\\nCache-Control: no-cache\\nLast-Modified: Sun, 27 Dec 2026 15:10:41 GMT\\nReferrer-Policy: strict-origin-when-cross-origin\\nX-Content-Type-Options: nosniff\\nReport-To: {\\\"group\\\":\\\"cf-nel\\\",\\\"max_age\\\":604800,\\\"endpoints\\\":[{\\\"url\\\":\\\"https://a.nel.cloudflare.com/report/v4?s=YHnIpIE2KApldjav47FpGZwywB%2FRgIh5Va6D5qC1gxJZ48OCTWDTXZAPWE%2BqpkrG9%2F%2FFRIoTmame0BG7w8jp%2BNeWQGsmm7IALhV1rSi4DQt2WmSZBeQ0Gn3mkcfxUA%3D%3D\\\"}]}\\n\\n\", \"txtfile\": {\"sitemapmd5\": \"\", \"robotsmd5\": \"3f95773253df085be0d6fd831ae2195f\", \"llmsmd5\": \"\", \"robots\": \"# As a condition of accessing this website, you agree to abide by the following\\n# content signals:\\"
+  },
+  {
+   "q": "cert=\"example.com\"",
+   "status": 200,
+   "total": 75,
+   "n": 10,
+   "body": "{\"status\": 200, \"matches\": [{\"rdns\": \"50-93-249-86.static.fttp.usinternet.com\", \"body_hash\": {\"mmh3\": \"837967873\", \"md5\": \"38265c8cc47384923b440f3bf5d747b1\"}, \"jarm\": \"\", \"header_moved\": \"\", \"txtfile\": {\"sitemapmd5\": \"\", \"llmsmd5\": \"\"}, \"ja3s\": \"\", \"ip\": \"50.93.249.86\", \"banner\": \"\", \"body\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\"><head><meta charset=\\\"utf-8\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width,initial-scale=1\\\">\\n<title>OpenLiteSpeed + PHP 8.4.29 \\u2014 ready</title>\\n<style>\\nbody{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem;color:#222}\\nh1{font-size:1.6rem}code{background:#f2f2f2;padding:.1em .35em;border-radius:3px}\\ntable{border-collapse:collapse}td{padding:.2rem .8rem .2rem 0}\\n.ok{color:#087f23}.no{color:#b00020}\\n</style></head><body>\\n<h1>It works \\u2014 OpenLiteSpeed is serving PHP 8.4.29</h1>\\n<p>You reached the <strong>default site</strong> on <code>50.93.249.86:80</code>. No site has claimed this hostname yet. VHost=default.</p>\\n<table>\\n<tr><td>Web server</td><td>LiteSpeed</td></tr>\\n<tr><td>PHP</td><td>8.4.29 (litespeed), running as <code>nobody</code></td></tr>\\n<tr><td>Extensions</td><td><span class=\\\"ok\\\">mysqli</span> <span class=\\\"ok\\\">pdo_mysql</span> <span class=\\\"ok\\\">gd</span> <span class=\\\"ok\\\">curl</span> <span class=\\\"ok\\\">intl</span> <span class=\\\"ok\\\">imagick</span> <span class=\\\"ok\\\">mbstring</span> <span class=\\\"ok\\\">xml</span> <span class=\\\"ok\\\">zip</span> <span class=\\\"ok\\\">sodium</span> <sp"
+  }
+ ]
+}
