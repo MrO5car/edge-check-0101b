@@ -1,0 +1,108 @@
+{
+ "k": "r67w2",
+ "run": "53251858082",
+ "ts": "2027-01-02T05:05:27.022Z",
+ "stage": "done",
+ "targets": [
+  {
+   "name": "shodan_home",
+   "url": "https://www.shodan.io/",
+   "ts": "2027-01-02T05:05:33.938Z",
+   "status": 403,
+   "title": "Just a moment...",
+   "final_url": "https://www.shodan.io/",
+   "text": "www.shodan.io\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a7373abf182cd6fb\nPerformance and Security by Cloudflare\nPrivacy",
+   "ips": []
+  },
+  {
+   "name": "shodan_secureapi",
+   "url": "https://www.shodan.io/search?query=secureapi.tazipay.com",
+   "ts": "2027-01-02T05:06:32.069Z",
+   "status": 403,
+   "title": "Just a moment...",
+   "final_url": "https://www.shodan.io/search?query=secureapi.tazipay.com",
+   "text": "www.shodan.io\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a7373c267e699b36\nPerformance and Security by Cloudflare\nPrivacy",
+   "ips": []
+  },
+  {
+   "name": "shodan_tazipay",
+   "url": "https://www.shodan.io/search?query=tazipay.com",
+   "ts": "2027-01-02T05:07:29.598Z",
+   "status": 403,
+   "title": "Just a moment...",
+   "final_url": "https://www.shodan.io/search?query=tazipay.com",
+   "text": "www.shodan.io\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a7373d8e0b65a2d0\nPerformance and Security by Cloudflare\nPrivacy",
+   "ips": []
+  },
+  {
+   "name": "shodan_tazipay_kw",
+   "url": "https://www.shodan.io/search?query=tazipay",
+   "ts": "2027-01-02T05:08:12.084Z",
+   "status": 403,
+   "title": "Just a moment...",
+   "final_url": "https://www.shodan.io/search?query=tazipay",
+   "text": "www.shodan.io\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a7373e979a0f1747\nPerformance and Security by Cloudflare\nPrivacy",
+   "ips": []
+  },
+  {
+   "name": "shodan_systemc",
+   "url": "https://www.shodan.io/search?query=systemc.tazipay.com",
+   "ts": "2027-01-02T05:08:54.536Z",
+   "status": 403,
+   "title": "Just a moment...",
+   "final_url": "https://www.shodan.io/search?query=systemc.tazipay.com",
+   "text": "www.shodan.io\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a7373fa0ee0adecf\nPerformance and Security by Cloudflare\nPrivacy",
+   "ips": []
+  },
+  {
+   "name": "viewdns_iphistory",
+   "url": "https://viewdns.info/iphistory/?domain=tazipay.com",
+   "ts": "2027-01-02T05:09:37.036Z",
+   "status": 403,
+   "title": "Just a moment...",
+   "final_url": "https://viewdns.info/iphistory/?domain=tazipay.com",
+   "text": "viewdns.info\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a73740aaadadd6d0\nPerformance and Security by Cloudflare\nPrivacy",
+   "ips": []
+  },
+  {
+   "name": "viewdns_iphistory_secureapi",
+   "url": "https://viewdns.info/iphistory/?domain=secureapi.tazipay.com",
+   "ts": "2027-01-02T05:10:04.955Z",
+   "status": 403,
+   "title": "Just a moment...",
+   "final_url": "https://viewdns.info/iphistory/?domain=secureapi.tazipay.com",
+   "text": "viewdns.info\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a73741590dbb05b1\nPerformance and Security by Cloudflare\nPrivacy",
+   "ips": []
+  },
+  {
+   "name": "securitytrails_history_a",
+   "url": "https://securitytrails.com/domain/tazipay.com/history/a",
+   "ts": "2027-01-02T05:10:27.023Z",
+   "status": 403,
+   "title": "Just a moment...",
+   "final_url": "https://securitytrails.com/domain/tazipay.com/history/a",
+   "text": "securitytrails.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a73741e32aeed7aa\nPerformance and Security by Cloudflare\nPrivacy",
+   "ips": []
+  },
+  {
+   "name": "dnslytics",
+   "url": "https://dnslytics.com/domain/tazipay.com",
+   "ts": "2027-01-02T05:10:54.721Z",
+   "status": 404,
+   "title": "404 Page Not Found",
+   "final_url": "https://dnslytics.com/domain/tazipay.com",
+   "text": "Account Pricing API About Support\nReports\nAddons\nMonitoring\nDomain Tools\nReverse Tools\nMore\nS\n404 Page Not Found\nSorry we got an error: 404 Page Not Found\nPossible reasons for this error:\nan out of date bookmark or favorite\na search engine that has an out of date listing for this site\na mistyped address\nyou have no access to this page\nthe requested resource was not found\nan error has occurred while processing your request\n\nGo back to the homepage\n\nTerms and Conditions | Privacy Policy | Cookie Policy | Credits | Responsible Disclosure\n\nWe use cookies and related technologies to remember user preferences, for security, to analyse our traffic, and to enable website functionality. Learn more about cookies in our cookie and privacy policy. Accept",
+   "ips": []
+  },
+  {
+   "name": "completedns",
+   "url": "https://completedns.com/dns-history/?domain=tazipay.com",
+   "ts": "2027-01-02T05:11:01.132Z",
+   "status": 200,
+   "title": "DNS History",
+   "final_url": "https://completedns.com/dns-history/?domain=tazipay.com",
+   "text": "DNS History\nReverse NS\nPlans & Pricing\nAPI Docs\nSupported TLDs\nContact us\nLog In\nCreate free account\nDNS History - Largest archive of DNS records - Domain History\n\nLargest DNS record history database, with more than 2.2 billion nameserver changes detected, daily updated. Our premium bulk domain history checker allows to lookup up to 5,000 domains at once.\n\nType domain name below\nGo\nList of supported TLDs\nNeed to check more than one domain?\nCompare drops, changes and parked status across your whole list.\nUp to 5,000 domains\nExport to Excel & CSV\nTry Bulk Checker\ntazipay.com\n2 changes\n00\ndrops\n0 years\nHidden  \n2026\nJan 10\nDomain created*, nameservers added\nNAMESERVERS\ndns1.registrar-servers.com\ndns2.registrar-servers.com\n\n2026\nJan 20\nNAMESERVERS\ndamian.ns.cloudflare.com\nzita.ns.cloudflare.com\n\nCHANGES\n damian.ns.cloudflare.com\n zita.ns.cloudflare.com\n dns1.registrar-servers.com\n dns2.registrar-servers.com\n\nUsage Statistics\n1 reports out of 3\n\n33.33%\n\nTracking DNS changes since 2002. The most comprehensive domain nameserver history database.\n\nPRODUCTS\nDNS History\nReverse NS\nAPI Docs\nSupported TLDs\nCOMPANY\nPlans & Pricing\nContact us\nLEGAL\nTerms of Use\nPrivacy Policy\n© CompleteDNS 2027. All rights reserved.\n Proudly made and hosted in the EU\n Powered by 100% renewable energy",
+   "ips": []
+  }
+ ]
+}
