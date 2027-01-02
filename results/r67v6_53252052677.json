@@ -1,0 +1,129 @@
+{
+ "k": "r67v6",
+ "run": "53252052677",
+ "ts": "2027-01-02T05:07:00.924Z",
+ "stage": "done",
+ "zoomeye": [
+  {
+   "q": "cert:\"tazipay.com\"",
+   "status": 200,
+   "ms": 1191,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 89, \"labels\": [\"cert:\\\"tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"b19f1416751092717fe517ab49ceb878\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "cert:\"secureapi.tazipay.com\"",
+   "status": 200,
+   "ms": 1208,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 107, \"labels\": [\"cert:\\\"secureapi.tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"3f43143a78acb5778fb453020cda9a9f\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "cert:\"manage.tazipay.com\"",
+   "status": 200,
+   "ms": 1424,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 368, \"labels\": [\"cert:\\\"manage.tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"00dd2a6cdd93bf50d259dd2236e5cd41\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "cert:\"systemcontrol.tazipay.com\"",
+   "status": 200,
+   "ms": 1232,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 99, \"labels\": [\"cert:\\\"systemcontrol.tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"bfe8fd48c45e35f10fce8576ae05a3a2\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "cert:\"betaapi.tazipay.com\"",
+   "status": 200,
+   "ms": 1406,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 183, \"labels\": [\"cert:\\\"betaapi.tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"4f6f2db98971403669355890ef7bd62e\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "hostname:\"tazipay.com\"",
+   "status": 200,
+   "ms": 995,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 165, \"labels\": [\"hostname:\\\"tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"9d7ccbdd4d0c3c89443fe95a25523888\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "cert:\"systemc.tazipay.com\"",
+   "status": 200,
+   "ms": 981,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 138, \"labels\": [\"cert:\\\"systemc.tazipay.com\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"03cd90da0bd35c85dea74c4c297e3f02\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  },
+  {
+   "q": "ssl_cert:\"tazipay\"",
+   "status": 200,
+   "ms": 1171,
+   "total": 0,
+   "n": 0,
+   "body": "{\"status\": 200, \"matches\": [], \"total\": 0, \"took\": 106, \"labels\": [\"ssl_cert:\\\"tazipay\\\"\"], \"api_dic\": {}, \"pageSize\": 10, \"ipip_match\": {}, \"ips\": [], \"site_match\": \"\", \"aggs\": \"d38d59c80d8f5235943363afed3c66e5\", \"max\": 10, \"file_id\": \"\", \"cve\": []}"
+  }
+ ],
+ "cc": [
+  {
+   "c": "CC-MAIN-2026-51",
+   "u": "tazipay.com/*",
+   "status": 404,
+   "body": "{\"message\": \"No Captures found for: tazipay.com/\"}"
+  },
+  {
+   "c": "CC-MAIN-2026-51",
+   "u": "secureapi.tazipay.com/*",
+   "status": 502,
+   "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.31.11</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n"
+  },
+  {
+   "c": "CC-MAIN-2026-51",
+   "u": "betaapi.tazipay.com/*",
+   "status": 504,
+   "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx/1.31.11</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n"
+  },
+  {
+   "c": "CC-MAIN-2026-49",
+   "u": "tazipay.com/*",
+   "status": 404,
+   "body": "\"No index found for collection 'CC-MAIN-2026-49'\""
+  },
+  {
+   "c": "CC-MAIN-2026-49",
+   "u": "secureapi.tazipay.com/*",
+   "status": 404,
+   "body": "\"No index found for collection 'CC-MAIN-2026-49'\""
+  },
+  {
+   "c": "CC-MAIN-2026-49",
+   "u": "betaapi.tazipay.com/*",
+   "status": 404,
+   "body": "\"No index found for collection 'CC-MAIN-2026-49'\""
+  },
+  {
+   "c": "CC-MAIN-2026-47",
+   "u": "tazipay.com/*",
+   "status": 502,
+   "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.31.11</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n"
+  },
+  {
+   "c": "CC-MAIN-2026-47",
+   "u": "secureapi.tazipay.com/*",
+   "status": 404,
+   "body": "{\"message\": \"No Captures found for: secureapi.tazipay.com/\"}"
+  },
+  {
+   "c": "CC-MAIN-2026-47",
+   "u": "betaapi.tazipay.com/*",
+   "status": 404,
+   "body": "{\"message\": \"No Captures found for: betaapi.tazipay.com/\"}"
+  }
+ ],
+ "ipinfo": "{\n  \"ip\": \"20.84.159.122\",\n  \"city\": \"Des Moines\",\n  \"region\": \"Iowa\",\n  \"country\": \"US\",\n  \"loc\": \"41.6005,-93.6091\",\n  \"org\": \"AS8075 Microsoft Corporation\",\n  \"postal\": \"50309\",\n  \"timezone\": \"Amer"
+}
