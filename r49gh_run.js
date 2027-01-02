@@ -42,10 +42,10 @@ const txtOf = async (page, n = 1200) => { try { return await page.evaluate((n) =
         tr.url = page.url();
         tr.text = (await txtOf(page, 1200)).replace(/\n+/g, ' | ');
         const tl = tr.text.toLowerCase();
-        tr.captcha = /verify your account|confirm you.re human|puzzle|arkose|funcaptcha|captcha|security check/i.test(tr.text) || (await page.$('iframe[src*="arkose"], iframe[title*="captcha"], #fun-captcha, .funcaptcha'));
-        tr.devverify = /device verification|verify your device|we sent a verification code|enter the code|check your email|verify.*email/i.test(tl) || /sessions\/verified-device|login\/device/.test(tr.url);
-        tr.twofa = /two-factor|authentication code|authenticator|verify with a code|passkey|approve.*sign in/i.test(tl) || /two-factor/.test(tr.url);
         tr.wrong = /incorrect username or password/i.test(tl);
+        tr.captcha = !tr.wrong && (/verify your account|confirm you.re human|puzzle/i.test(tr.text) || !!(await page.$('iframe[src*="arkose"], iframe[title*="captcha"], #fun-captcha, .funcaptcha')));
+        tr.devverify = !tr.wrong && (/device verification|verify your device|we sent a verification code/i.test(tl) || /sessions\/verified-device|login\/device/.test(tr.url));
+        tr.twofa = !tr.wrong && (/two-factor authentication|authentication code|authenticator app|verify with a code/i.test(tl) || /two-factor|\/sessions\/two-factor/.test(tr.url));
         tr.logged = !tr.wrong && !tr.devverify && !tr.twofa && (/github\.com\/(dashboard)?(\?|$)/.test(tr.url) || !!(await page.$('meta[name="user-login"]'))) && !/\/login/.test(tr.url);
         out.tries.push(tr);
         L('GH TRY ' + i + ' len=' + pw.length + ' url=' + tr.url.slice(0, 100) + ' wrong=' + tr.wrong + ' captcha=' + !!tr.captcha + ' dev=' + tr.devverify + ' 2fa=' + tr.twofa + ' logged=' + tr.logged + ' text=' + tr.text.slice(0, 200));
