@@ -1,0 +1,49 @@
+{
+ "k": "r67v3",
+ "run": "53250331736",
+ "ts": "2027-01-02T04:49:34.157Z",
+ "stage": "done",
+ "fofa": [
+  {
+   "query": "cert.sn=\"277142663951773656012873554118017006301\"",
+   "status": 200,
+   "ms": 2787,
+   "code": 0,
+   "message": "",
+   "body": "{\"code\":0,\"message\":\"\",\"data\":{\"assets\":[],\"consumed_fpoint\":0,\"required_fpoints\":0,\"took\":1583,\"mode\":\"extended\",\"q\":\"cert.sn=\\\"277142663951773656012873554118017006301\\\"\",\"tip\":\"\",\"qbase64\":\"Y2VydC5zbj0iMjc3MTQyNjYzOTUxNzczNjU2MDEyODczNTU0MTE4MDE3MDA2MzAxIg==\",\"is_ipq\":false,\"body\":\"\",\"mask_fields\":[\"products2\",\"products3\",\"products4\",\"products5\",\"sdk_hash\",\"products0\",\"products1\"],\"actual_filter_type\":\"last_year\",\"syntax_type\":\"first_class\",\"page\":{\"num\":1,\"size\":20,\"total\":0}}}"
+  },
+  {
+   "query": "cert.sn=\"500806910044485364852750124398893266735838\"",
+   "status": 200,
+   "ms": 1489,
+   "code": 0,
+   "message": "",
+   "body": "{\"code\":0,\"message\":\"\",\"data\":{\"assets\":[],\"consumed_fpoint\":0,\"required_fpoints\":0,\"took\":1042,\"mode\":\"extended\",\"q\":\"cert.sn=\\\"500806910044485364852750124398893266735838\\\"\",\"tip\":\"\",\"qbase64\":\"Y2VydC5zbj0iNTAwODA2OTEwMDQ0NDg1MzY0ODUyNzUwMTI0Mzk4ODkzMjY2NzM1ODM4Ig==\",\"is_ipq\":false,\"body\":\"\",\"mask_fields\":[\"products1\",\"products2\",\"products4\",\"products5\",\"sdk_hash\",\"products0\",\"products3\"],\"actual_filter_type\":\"last_year\",\"syntax_type\":\"first_class\",\"page\":{\"num\":1,\"size\":20,\"total\":0}}}"
+  },
+  {
+   "query": "cert.sn=\"447473833990243219679168638635233872735075\"",
+   "status": 200,
+   "ms": 984,
+   "code": 0,
+   "message": "",
+   "body": "{\"code\":0,\"message\":\"\",\"data\":{\"assets\":[],\"consumed_fpoint\":0,\"required_fpoints\":0,\"took\":576,\"mode\":\"extended\",\"q\":\"cert.sn=\\\"447473833990243219679168638635233872735075\\\"\",\"tip\":\"\",\"qbase64\":\"Y2VydC5zbj0iNDQ3NDczODMzOTkwMjQzMjE5Njc5MTY4NjM4NjM1MjMzODcyNzM1MDc1Ig==\",\"is_ipq\":false,\"body\":\"\",\"mask_fields\":[\"products0\",\"products2\",\"products3\",\"products4\",\"sdk_hash\",\"products1\",\"products5\"],\"actual_filter_type\":\"last_year\",\"syntax_type\":\"first_class\",\"page\":{\"num\":1,\"size\":20,\"total\":0}}}"
+  },
+  {
+   "query": "cert.sn=\"568116452954925094483375845021275878616385\"",
+   "status": 200,
+   "ms": 9549,
+   "code": 0,
+   "message": "",
+   "body": "{\"code\":0,\"message\":\"\",\"data\":{\"assets\":[],\"consumed_fpoint\":0,\"required_fpoints\":0,\"took\":8489,\"mode\":\"extended\",\"q\":\"cert.sn=\\\"568116452954925094483375845021275878616385\\\"\",\"tip\":\"\",\"qbase64\":\"Y2VydC5zbj0iNTY4MTE2NDUyOTU0OTI1MDk0NDgzMzc1ODQ1MDIxMjc1ODc4NjE2Mzg1Ig==\",\"is_ipq\":false,\"body\":\"\",\"mask_fields\":[\"products1\",\"products2\",\"sdk_hash\",\"products0\",\"products3\",\"products4\",\"products5\"],\"actual_filter_type\":\"last_year\",\"syntax_type\":\"first_class\",\"page\":{\"num\":1,\"size\":20,\"total\":0}}}"
+  },
+  {
+   "query": "cert.sn=\"440014561792053009959518459149956840926850\"",
+   "status": 200,
+   "ms": 402,
+   "code": -3000,
+   "message": "[-3000] IP访问异常，疑似为爬虫被暂时禁止访问，登录账号可用。",
+   "body": "{\"code\":-3000,\"message\":\"[-3000] IP访问异常，疑似为爬虫被暂时禁止访问，登录账号可用。\",\"data\":\"\"}"
+  }
+ ],
+ "ipinfo": "{\n  \"ip\": \"135.232.200.64\",\n  \"city\": \"Chicago\",\n  \"region\": \"Illinois\",\n  \"country\": \"US\",\n  \"loc\": \"41.8500,-87.6500\",\n  \"org\": \"AS8075 Microsoft Corporation\",\n  \"postal\": \"60608\",\n  \"timezone\": \"America/Chicago\",\n  \"readme\": \"https://ipinfo.io/missingauth\"\n}"
+}
