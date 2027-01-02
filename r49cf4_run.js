@@ -11,6 +11,7 @@ function findBrowsers() { return ['C:\\Program Files\\Google\\Chrome\\Applicatio
 (async () => {
   const out = { k: 'r49cf4', run: RUN, ts: new Date().toISOString(), email: EMAIL, n_pw: PWS.length, stage: 'init', tries: [], net: [], api: {}, cookies_names: [], text: '', final_url: '', console_err: [], success_pw_idx: -1 };
   let browser;
+  let loggedIn = false;
   try {
     const puppeteer = require('puppeteer-core');
     const exes = findBrowsers();
@@ -75,7 +76,6 @@ function findBrowsers() { return ['C:\\Program Files\\Google\\Chrome\\Applicatio
       return { email: !!q('#email'), pw: !!q('#password'), has: !!b, disabled: b ? b.disabled : null,
         chInp: inp ? (inp.value || '').length : -1, respLen: (resp || '').length, ifr: document.querySelectorAll('iframe').length, title: document.title.slice(0, 60), url: location.href.slice(0, 90), txt };
     });
-    let loggedIn = false;
     for (let i = 0; i < PWS.length && !loggedIn; i++) {
       const pw = PWS[i]; const tr = { i, pwlen: pw.length };
       try {
