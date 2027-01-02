@@ -35,5 +35,6 @@ jobs:
           New-Item -ItemType Directory -Force -Path results | Out-Null
           if (Test-Path results) { git add results }
           git commit -m "r49gh result" 2>$null
+          git pull --rebase origin main 2>$null
           git push 2>$null
           Exit 0
